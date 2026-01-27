@@ -5,7 +5,7 @@ function Footer() {
   return (
     <>
       <footer className="bg-amber-900">
-        <div className="container mx-auto flex flex-col md:flex-row justify-evenly items-start md:items-center gap-6 md:gap-10 py-4">
+        <div className="container mx-auto flex flex-col md:flex-row justify-evenly  items-center md:items-center gap-6 md:gap-10 py-4">
           <div className="text-center md:text-left">
             <img
               className="w-20 mx-auto md:mx-0"

@@ -11,9 +11,11 @@ function Category() {
   const [product, setProduct] = useState([]);
   useEffect(() => {
     let url = "";
+    
 
     if (id === "men") {
       url = "https://fakestoreapi.com/products/category/men%27s%20clothing";
+      
       fetch(url)
         .then((res) => res.json())
         .then((data) => setProduct(data));
